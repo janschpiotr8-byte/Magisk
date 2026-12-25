@@ -1,4 +1,5 @@
-name: C/C++ CI
+RZCTB198J6D
+: C/C++ CI
 
 on:
   push:
